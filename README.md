@@ -1,16 +1,15 @@
-## Hi there 👋
+# Sufyan Jami
 
-<!--
-**sufyanjami/sufyanjami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer based in Canada.
 
-Here are some ideas to get you started:
+I work primarily with C#/.NET and TypeScript, building
+enterprise applications, integrations and automation tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Outside of work, I build and operate [Mainmark](https://mainmark.io),
+a SaaS platform for small businesses.
+
+Most of my professional and commercial work lives in private
+repositories.
+
+[Portfolio](https://sufyanjami.com) ·
+[LinkedIn](https://linkedin.com/in/sufyanjami)
