@@ -1,6 +1,6 @@
 # Sufyan Jami
 
-Full Stack Developer based in Canada.
+Full Stack Developer
 
 Most of my professional and commercial work lives in private
 repositories.
